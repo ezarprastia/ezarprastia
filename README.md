@@ -17,6 +17,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-![Don't Forget to Smile...](https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cWdqbmxzZGk2dGN1c2ZvNGdjYWlvNWM4N3g1Nno4ZmVobzdlcWxiNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/USR9bpLz893PYVHk7C/giphy.gif)
-
 - 🌱 I’m currently learning Web Development in [Muhammadiyah University of Sidoarjo](https://umsida.ac.id)
+
+
+![Don't Forget to Smile...](https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cWdqbmxzZGk2dGN1c2ZvNGdjYWlvNWM4N3g1Nno4ZmVobzdlcWxiNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/USR9bpLz893PYVHk7C/giphy.gif)
