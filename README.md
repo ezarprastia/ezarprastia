@@ -1,6 +1,6 @@
 ## Ahlan! My Name is Ezar Prastia 👋
 
-![ezartxt](img/txt%20-%20Copy.png)
+![ezartxt](img/github-header-banner.png)
 
 <!--
 **ezarprastia/ezarprastia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
