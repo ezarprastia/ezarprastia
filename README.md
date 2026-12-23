@@ -1,4 +1,6 @@
-## Hi there 👋
+## Ahlan! My Name is Ezar Prastia 👋
+
+![ezartxt](img/txt%20-%20Copy.png)
 
 <!--
 **ezarprastia/ezarprastia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +16,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+![Don't Forget to Smile...](https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cWdqbmxzZGk2dGN1c2ZvNGdjYWlvNWM4N3g1Nno4ZmVobzdlcWxiNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/USR9bpLz893PYVHk7C/giphy.gif)
+
+- 🌱 I’m currently learning Web Development in [Muhammadiyah University of Sidoarjo](https://umsida.ac.id)
